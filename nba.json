@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T07:12:39.182516Z",
+  "generated_utc": "2026-11-29T16:20:13.041510Z",
   "dates": [
     {
       "games": [
@@ -262,32 +262,6 @@
               "score": 0
             }
           }
-        },
-        {
-          "gamePk": "401910050",
-          "gameDate": "2026-11-29T01:30Z",
-          "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "PHI"
-              },
-              "score": 93
-            },
-            "home": {
-              "team": {
-                "abbreviation": "HOU"
-              },
-              "score": 131
-            }
-          }
         }
       ]
     }
@@ -298,7 +272,7 @@
       "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261128",
       "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129"
     ],
-    "games_count": 11,
+    "games_count": 10,
     "http_timeout_sec": 12.0,
     "version": "nba-relay-1.1",
     "preview_hours": 36,
