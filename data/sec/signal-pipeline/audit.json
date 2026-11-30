@@ -1,32 +1,18 @@
 {
   "schema": "mypybite.signal-pipeline-audit.v1",
-  "runAt": "2026-11-28T02:00:41Z",
-  "watchedCandidateCount": 558,
-  "pendingCandidateCount": 2,
+  "runAt": "2026-11-30T23:00:43Z",
+  "watchedCandidateCount": 559,
+  "pendingCandidateCount": 1,
   "autoApprovedCount": 0,
-  "quarantinedCount": 2,
+  "quarantinedCount": 1,
   "records": [
     {
-      "candidateId": "sec:0002001011-26-000159:0001819994",
+      "candidateId": "sec:0002115436-26-000054:0002115436",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0002001011-26-000159",
-      "cik": "0001819994",
-      "completedAt": "2026-11-28T02:00:41Z",
-      "stage": "publication-gate",
-      "reasons": [
-        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
-        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0002001011-26-000158:0001819994",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0002001011-26-000158",
-      "cik": "0001819994",
-      "completedAt": "2026-11-28T02:00:41Z",
+      "accessionNumber": "0002115436-26-000054",
+      "cik": "0002115436",
+      "completedAt": "2026-11-30T23:00:43Z",
       "stage": "document-collection",
       "reasons": [
         "Document URL leaves the expected accession directory."
