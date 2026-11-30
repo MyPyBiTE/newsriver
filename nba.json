@@ -1,187 +1,187 @@
 {
-  "generated_utc": "2026-11-30T03:44:52.433951Z",
+  "generated_utc": "2026-11-30T14:33:41.986795Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401910059",
-          "gameDate": "2026-11-30T01:30Z",
+          "gamePk": "401910061",
+          "gameDate": "2026-12-01T00:00Z",
           "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "4th",
-            "currentQuarter": "4th"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "LAC"
+                "abbreviation": "WSH"
               },
-              "score": 103
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "GSW"
+                "abbreviation": "CHA"
               },
-              "score": 103
+              "score": 0
             }
           }
         },
         {
-          "gamePk": "401910060",
-          "gameDate": "2026-11-30T02:00Z",
+          "gamePk": "401910062",
+          "gameDate": "2026-12-01T00:00Z",
           "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "3rd",
-            "currentQuarter": "3rd"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "MIN"
-              },
-              "score": 77
-            },
-            "home": {
-              "team": {
-                "abbreviation": "SAC"
-              },
-              "score": 57
-            }
-          }
-        },
-        {
-          "gamePk": "401910055",
-          "gameDate": "2026-11-29T23:00Z",
-          "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "ORL"
-              },
-              "score": 108
-            },
-            "home": {
-              "team": {
-                "abbreviation": "DET"
-              },
-              "score": 101
-            }
-          }
-        },
-        {
-          "gamePk": "401910056",
-          "gameDate": "2026-11-29T23:00Z",
-          "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "ATL"
-              },
-              "score": 132
-            },
-            "home": {
-              "team": {
-                "abbreviation": "NYK"
-              },
-              "score": 108
-            }
-          }
-        },
-        {
-          "gamePk": "401910057",
-          "gameDate": "2026-11-29T23:00Z",
-          "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "DEN"
               },
-              "score": 105
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "TOR"
+                "abbreviation": "DET"
               },
-              "score": 118
+              "score": 0
             }
           }
         },
         {
-          "gamePk": "401910058",
-          "gameDate": "2026-11-29T23:00Z",
+          "gamePk": "401910063",
+          "gameDate": "2026-12-01T00:30Z",
           "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "OKC"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "BKN"
+              },
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910064",
+          "gameDate": "2026-12-01T00:30Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "LAL"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "HOU"
+              },
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910065",
+          "gameDate": "2026-12-01T01:00Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "BOS"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "DAL"
+              },
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910066",
+          "gameDate": "2026-12-01T01:00Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "SAS"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "MIL"
+              },
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910067",
+          "gameDate": "2026-12-01T03:00Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "NOP"
               },
-              "score": 109
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "POR"
+                "abbreviation": "SAC"
               },
-              "score": 112
-            }
-          }
-        },
-        {
-          "gamePk": "401910053",
-          "gameDate": "2026-11-29T22:00Z",
-          "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "PHX"
-              },
-              "score": 105
-            },
-            "home": {
-              "team": {
-                "abbreviation": "UTAH"
-              },
-              "score": 112
+              "score": 0
             }
           }
         }
@@ -191,8 +191,8 @@
   "_meta": {
     "source": "espn",
     "urls": [
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261128",
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129"
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129",
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130"
     ],
     "games_count": 7,
     "http_timeout_sec": 12.0,
