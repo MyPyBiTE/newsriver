@@ -1,32 +1,18 @@
 {
   "schema": "mypybite.signal-pipeline-audit.v1",
-  "runAt": "2026-12-01T11:33:45Z",
-  "watchedCandidateCount": 566,
-  "pendingCandidateCount": 7,
+  "runAt": "2026-12-02T21:17:26Z",
+  "watchedCandidateCount": 572,
+  "pendingCandidateCount": 6,
   "autoApprovedCount": 0,
-  "quarantinedCount": 7,
+  "quarantinedCount": 6,
   "records": [
     {
-      "candidateId": "sec:0000037996-26-000197:0000037996",
+      "candidateId": "sec:0001724605-26-000009:0000059478",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0000037996-26-000197",
-      "cik": "0000037996",
-      "completedAt": "2026-12-01T11:33:45Z",
-      "stage": "publication-gate",
-      "reasons": [
-        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
-        "Important and Critical events require high confidence; other events require at least moderate confidence."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0001193125-26-482552:0001652044",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0001193125-26-482552",
-      "cik": "0001652044",
-      "completedAt": "2026-12-01T11:33:45Z",
+      "accessionNumber": "0001724605-26-000009",
+      "cik": "0000059478",
+      "completedAt": "2026-12-02T21:17:26Z",
       "stage": "publication-gate",
       "reasons": [
         "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
@@ -37,51 +23,12 @@
       "eventId": null
     },
     {
-      "candidateId": "sec:0001193125-26-482550:0001652044",
+      "candidateId": "sec:0000070858-26-000611:0000070858",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001193125-26-482550",
-      "cik": "0001652044",
-      "completedAt": "2026-12-01T11:33:45Z",
-      "stage": "document-collection",
-      "reasons": [
-        "Document URL leaves the expected accession directory."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0001193125-26-482548:0001652044",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0001193125-26-482548",
-      "cik": "0001652044",
-      "completedAt": "2026-12-01T11:33:45Z",
-      "stage": "document-collection",
-      "reasons": [
-        "Document URL leaves the expected accession directory."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0001193125-26-482547:0001652044",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0001193125-26-482547",
-      "cik": "0001652044",
-      "completedAt": "2026-12-01T11:33:45Z",
-      "stage": "document-collection",
-      "reasons": [
-        "Document URL leaves the expected accession directory."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0001193125-26-482545:0001652044",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0001193125-26-482545",
-      "cik": "0001652044",
-      "completedAt": "2026-12-01T11:33:45Z",
+      "accessionNumber": "0000070858-26-000611",
+      "cik": "0000070858",
+      "completedAt": "2026-12-02T21:17:26Z",
       "stage": "publication-gate",
       "reasons": [
         "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
@@ -92,12 +39,53 @@
       "eventId": null
     },
     {
-      "candidateId": "sec:0001193125-26-482544:0001652044",
+      "candidateId": "sec:0001108524-26-000258:0001108524",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001193125-26-482544",
-      "cik": "0001652044",
-      "completedAt": "2026-12-01T11:33:45Z",
+      "accessionNumber": "0001108524-26-000258",
+      "cik": "0001108524",
+      "completedAt": "2026-12-02T21:17:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0002001011-26-000160:0001819994",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0002001011-26-000160",
+      "cik": "0001819994",
+      "completedAt": "2026-12-02T21:17:26Z",
+      "stage": "document-collection",
+      "reasons": [
+        "Document URL leaves the expected accession directory."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0001140361-26-046623:0001404912",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0001140361-26-046623",
+      "cik": "0001404912",
+      "completedAt": "2026-12-02T21:17:26Z",
+      "stage": "document-collection",
+      "reasons": [
+        "Document URL leaves the expected accession directory."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000087347-26-000136:0000087347",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000087347-26-000136",
+      "cik": "0000087347",
+      "completedAt": "2026-12-02T21:17:26Z",
       "stage": "publication-gate",
       "reasons": [
         "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
