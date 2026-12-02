@@ -1,11 +1,33 @@
 {
   "schema": "mypybite.sec-intake.v1",
-  "updatedAt": "2026-11-28T17:43:10Z",
-  "recordCount": 60195,
-  "latestFiledDate": "2026-11-27",
+  "updatedAt": "2026-12-02T07:10:06Z",
+  "recordCount": 62993,
+  "latestFiledDate": "2026-12-01",
   "requestedEndDate": null,
-  "resolvedArchiveEndDate": "2026-11-27",
+  "resolvedArchiveEndDate": "2026-12-01",
   "checkedSources": [
+    {
+      "date": "2026-12-01",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261201.idx",
+      "status": "ok",
+      "targetRecords": 1348
+    },
+    {
+      "date": "2026-11-30",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261130.idx",
+      "status": "ok",
+      "targetRecords": 1451
+    },
+    {
+      "date": "2026-11-29",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261129.idx",
+      "status": "not_found"
+    },
+    {
+      "date": "2026-11-28",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261128.idx",
+      "status": "not_found"
+    },
     {
       "date": "2026-11-27",
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261127.idx",
@@ -62,28 +84,6 @@
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261118.idx",
       "status": "ok",
       "targetRecords": 1888
-    },
-    {
-      "date": "2026-11-17",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261117.idx",
-      "status": "ok",
-      "targetRecords": 2502
-    },
-    {
-      "date": "2026-11-16",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261116.idx",
-      "status": "ok",
-      "targetRecords": 2337
-    },
-    {
-      "date": "2026-11-15",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261115.idx",
-      "status": "not_found"
-    },
-    {
-      "date": "2026-11-14",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261114.idx",
-      "status": "not_found"
     }
   ]
 }
