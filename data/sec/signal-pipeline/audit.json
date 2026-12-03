@@ -1,18 +1,18 @@
 {
   "schema": "mypybite.signal-pipeline-audit.v1",
-  "runAt": "2026-12-02T21:17:26Z",
-  "watchedCandidateCount": 572,
-  "pendingCandidateCount": 6,
+  "runAt": "2026-12-03T12:09:44Z",
+  "watchedCandidateCount": 575,
+  "pendingCandidateCount": 3,
   "autoApprovedCount": 0,
-  "quarantinedCount": 6,
+  "quarantinedCount": 3,
   "records": [
     {
-      "candidateId": "sec:0001724605-26-000009:0000059478",
+      "candidateId": "sec:0001197649-26-000015:0001045810",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001724605-26-000009",
-      "cik": "0000059478",
-      "completedAt": "2026-12-02T21:17:26Z",
+      "accessionNumber": "0001197649-26-000015",
+      "cik": "0001045810",
+      "completedAt": "2026-12-03T12:09:44Z",
       "stage": "publication-gate",
       "reasons": [
         "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
@@ -23,43 +23,12 @@
       "eventId": null
     },
     {
-      "candidateId": "sec:0000070858-26-000611:0000070858",
+      "candidateId": "sec:0001193125-26-485643:0001652044",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0000070858-26-000611",
-      "cik": "0000070858",
-      "completedAt": "2026-12-02T21:17:26Z",
-      "stage": "publication-gate",
-      "reasons": [
-        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
-        "Important and Critical events require high confidence; other events require at least moderate confidence.",
-        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
-        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0001108524-26-000258:0001108524",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0001108524-26-000258",
-      "cik": "0001108524",
-      "completedAt": "2026-12-02T21:17:26Z",
-      "stage": "publication-gate",
-      "reasons": [
-        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
-        "Important and Critical events require high confidence; other events require at least moderate confidence.",
-        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0002001011-26-000160:0001819994",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0002001011-26-000160",
-      "cik": "0001819994",
-      "completedAt": "2026-12-02T21:17:26Z",
+      "accessionNumber": "0001193125-26-485643",
+      "cik": "0001652044",
+      "completedAt": "2026-12-03T12:09:44Z",
       "stage": "document-collection",
       "reasons": [
         "Document URL leaves the expected accession directory."
@@ -67,25 +36,12 @@
       "eventId": null
     },
     {
-      "candidateId": "sec:0001140361-26-046623:0001404912",
+      "candidateId": "sec:0001193125-26-485640:0001652044",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001140361-26-046623",
-      "cik": "0001404912",
-      "completedAt": "2026-12-02T21:17:26Z",
-      "stage": "document-collection",
-      "reasons": [
-        "Document URL leaves the expected accession directory."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0000087347-26-000136:0000087347",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0000087347-26-000136",
-      "cik": "0000087347",
-      "completedAt": "2026-12-02T21:17:26Z",
+      "accessionNumber": "0001193125-26-485640",
+      "cik": "0001652044",
+      "completedAt": "2026-12-03T12:09:44Z",
       "stage": "publication-gate",
       "reasons": [
         "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
