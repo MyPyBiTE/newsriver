@@ -1,11 +1,17 @@
 {
   "schema": "mypybite.sec-intake.v1",
-  "updatedAt": "2026-12-02T07:10:06Z",
-  "recordCount": 62993,
-  "latestFiledDate": "2026-12-01",
+  "updatedAt": "2026-12-03T11:56:51Z",
+  "recordCount": 65099,
+  "latestFiledDate": "2026-12-02",
   "requestedEndDate": null,
-  "resolvedArchiveEndDate": "2026-12-01",
+  "resolvedArchiveEndDate": "2026-12-02",
   "checkedSources": [
+    {
+      "date": "2026-12-02",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261202.idx",
+      "status": "ok",
+      "targetRecords": 2106
+    },
     {
       "date": "2026-12-01",
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261201.idx",
@@ -78,12 +84,6 @@
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261119.idx",
       "status": "ok",
       "targetRecords": 1639
-    },
-    {
-      "date": "2026-11-18",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261118.idx",
-      "status": "ok",
-      "targetRecords": 1888
     }
   ]
 }
