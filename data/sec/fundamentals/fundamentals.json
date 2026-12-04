@@ -1,6 +1,6 @@
 {
   "schema": "mypybite.fundamental-snapshot.v1",
-  "generatedAt": "2026-12-03T08:11:21Z",
+  "generatedAt": "2026-12-04T15:19:50Z",
   "source": "SEC EDGAR Companyfacts API",
   "method": "Latest point-in-time balance sheet facts plus latest full-fiscal-year cash-flow facts; no quarterly/annual period mixing.",
   "companies": [
@@ -3138,8 +3138,8 @@
       "legalName": "Salesforce, Inc.",
       "cohort": "technology-platform",
       "status": "available",
-      "latestPeriodEnd": "2026-08-20",
-      "cashChangePercent": -19.8,
+      "latestPeriodEnd": "2026-11-27",
+      "cashChangePercent": -26.2,
       "revenueGrowthPercent": 9.58,
       "operatingMarginPercent": 20.06,
       "scalabilityInputs": {
@@ -3156,9 +3156,9 @@
         {
           "id": "liquidity",
           "label": "Cash and liquidity",
-          "status": "neutral",
-          "headline": "Cash stands at $8.3B",
-          "detail": "Latest cash is $8.3B, versus $10.4B roughly one year earlier.",
+          "status": "pressure",
+          "headline": "Cash fell 26.2% year over year",
+          "detail": "Latest cash is $6.6B, versus $9.0B roughly one year earlier.",
           "evidence": [
             "cash",
             "cashPriorYear"
@@ -3201,8 +3201,8 @@
           "id": "balance-sheet",
           "label": "Liabilities and equity",
           "status": "supportive",
-          "headline": "Liabilities equal 65.0% of assets",
-          "detail": "Assets are $109.6B, liabilities $71.2B and equity $38.4B. Current ratio is 0.84. Retained earnings/accumulated deficit is $27.1B.",
+          "headline": "Liabilities equal 63.0% of assets",
+          "detail": "Assets are $110.7B, liabilities $69.7B and equity $41.0B. Current ratio is 0.73. Retained earnings/accumulated deficit is $28.8B.",
           "evidence": [
             "assets",
             "liabilities",
@@ -3214,17 +3214,17 @@
         }
       ],
       "summary": {
-        "pressureSignals": 0,
+        "pressureSignals": 1,
         "watchSignals": 0,
         "supportiveSignals": 2,
-        "conclusion": "The available facts show positive cash-generation and balance-sheet support, subject to filing context."
+        "conclusion": "At least one pressure or watch signal requires explanation from the filing."
       },
       "valuationInputs": {
         "freeCashFlow": 14402000000,
-        "totalDebt": 39288000000,
-        "netDebt": 30978000000,
+        "totalDebt": 39295000000,
+        "netDebt": 32671000000,
         "debtBasis": "reported-same-period",
-        "debtPeriodEnd": "2026-07-31",
+        "debtPeriodEnd": "2026-10-31",
         "unit": "USD",
         "shareCountBasis": "point-in-time",
         "method": "Free cash flow equals annual operating cash flow less capital expenditures for the same fiscal period; net debt equals reported or reconstructed debt less cash.",
@@ -3248,121 +3248,121 @@
       },
       "facts": {
         "cash": {
-          "value": 8310000000,
+          "value": 6624000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "CashAndCashEquivalentsAtCarryingValue",
           "label": "Cash and Cash Equivalents, at Carrying Value",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "assets": {
-          "value": 109620000000,
+          "value": 110706000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "Assets",
           "label": "Assets",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "currentAssets": {
-          "value": 22083000000,
+          "value": 18104000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "AssetsCurrent",
           "label": "Assets, Current",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "liabilities": {
-          "value": 71242000000,
+          "value": 69743000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "Liabilities",
           "label": "Liabilities",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "currentLiabilities": {
-          "value": 26336000000,
+          "value": 24798000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "LiabilitiesCurrent",
           "label": "Liabilities, Current",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "equity": {
-          "value": 38378000000,
+          "value": 40963000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "StockholdersEquity",
           "label": "Stockholders' Equity Attributable to Parent",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "retainedEarnings": {
-          "value": 27107000000,
+          "value": 28766000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "RetainedEarningsAccumulatedDeficit",
           "label": "Retained Earnings (Accumulated Deficit)",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "sharesOutstanding": {
-          "value": 823000000,
+          "value": 796000000,
           "unit": "shares",
           "taxonomy": "dei",
           "tag": "EntityCommonStockSharesOutstanding",
           "label": "Entity Common Stock, Shares Outstanding",
           "start": null,
-          "end": "2026-08-20",
-          "filed": "2026-08-27",
+          "end": "2026-11-27",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "debt": {
-          "value": 39288000000,
+          "value": 39295000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "LongTermDebt",
           "label": "Long-term Debt",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "currentDebt": {
           "value": 0,
@@ -3371,37 +3371,37 @@
           "tag": "LongTermDebtCurrent",
           "label": "Long-term Debt, Current Maturities",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "noncurrentDebt": {
-          "value": 39288000000,
+          "value": 39295000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "LongTermDebtNoncurrent",
           "label": "Long-term Debt, Excluding Current Maturities",
           "start": null,
-          "end": "2026-07-31",
-          "filed": "2026-08-27",
+          "end": "2026-10-31",
+          "filed": "2026-12-03",
           "form": "10-Q",
-          "accessionNumber": "0001108524-26-000190",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.html"
+          "accessionNumber": "0001108524-26-000260",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.html"
         },
         "cashPriorYear": {
-          "value": 10365000000,
+          "value": 8978000000,
           "unit": "USD",
           "taxonomy": "us-gaap",
           "tag": "CashAndCashEquivalentsAtCarryingValue",
           "label": "Cash and Cash Equivalents, at Carrying Value",
           "start": null,
-          "end": "2025-07-31",
-          "filed": "2025-09-04",
+          "end": "2025-10-31",
+          "filed": "2025-12-04",
           "form": "10-Q",
-          "accessionNumber": "0001108524-25-000088",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000088/0001108524-25-000088-index.html"
+          "accessionNumber": "0001108524-25-000238",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000238/0001108524-25-000238-index.html"
         },
         "revenuePriorYear": {
           "value": 37895000000,
