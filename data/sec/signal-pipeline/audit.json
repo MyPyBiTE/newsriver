@@ -1,21 +1,73 @@
 {
   "schema": "mypybite.signal-pipeline-audit.v1",
-  "runAt": "2026-12-04T13:31:54Z",
-  "watchedCandidateCount": 589,
-  "pendingCandidateCount": 1,
+  "runAt": "2026-12-04T18:32:50Z",
+  "watchedCandidateCount": 594,
+  "pendingCandidateCount": 5,
   "autoApprovedCount": 0,
-  "quarantinedCount": 1,
+  "quarantinedCount": 5,
   "records": [
     {
-      "candidateId": "sec:0001628280-26-077324:0001318605",
+      "candidateId": "sec:0000019617-26-000421:0000019617",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001628280-26-077324",
-      "cik": "0001318605",
-      "completedAt": "2026-12-04T13:31:54Z",
-      "stage": "analysis",
+      "accessionNumber": "0000019617-26-000421",
+      "cik": "0000019617",
+      "completedAt": "2026-12-04T18:32:50Z",
+      "stage": "document-collection",
       "reasons": [
-        "A source-supported disclosed action is required."
+        "SEC filing index lacks primary SC 13G/A document."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000019617-26-000420:0000019617",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000019617-26-000420",
+      "cik": "0000019617",
+      "completedAt": "2026-12-04T18:32:50Z",
+      "stage": "document-collection",
+      "reasons": [
+        "SEC filing index lacks primary SC 13G/A document."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000019617-26-000419:0000019617",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000019617-26-000419",
+      "cik": "0000019617",
+      "completedAt": "2026-12-04T18:32:50Z",
+      "stage": "document-collection",
+      "reasons": [
+        "SEC filing index lacks primary SC 13G/A document."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000019617-26-000418:0000019617",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000019617-26-000418",
+      "cik": "0000019617",
+      "completedAt": "2026-12-04T18:32:50Z",
+      "stage": "document-collection",
+      "reasons": [
+        "SEC filing index lacks primary SC 13G/A document."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000019617-26-000417:0000019617",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000019617-26-000417",
+      "cik": "0000019617",
+      "completedAt": "2026-12-04T18:32:50Z",
+      "stage": "document-collection",
+      "reasons": [
+        "SEC filing index lacks primary SC 13G/A document."
       ],
       "eventId": null
     }
