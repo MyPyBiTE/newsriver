@@ -1,37 +1,11 @@
 {
-  "generated_utc": "2026-12-05T01:41:04.183940Z",
+  "generated_utc": "2026-12-05T09:50:19.194677Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401909450",
-          "gameDate": "2026-12-05T00:00Z",
-          "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "3rd",
-            "currentQuarter": "3rd"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "PHI"
-              },
-              "score": 67
-            },
-            "home": {
-              "team": {
-                "abbreviation": "ATL"
-              },
-              "score": 62
-            }
-          }
-        },
-        {
-          "gamePk": "401909451",
-          "gameDate": "2026-12-05T02:30Z",
+          "gamePk": "401909452",
+          "gameDate": "2026-12-06T00:30Z",
           "status": {
             "detailedState": "Preview",
             "abstractGameState": "Preview"
@@ -43,13 +17,39 @@
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "SAS"
+                "abbreviation": "BOS"
               },
               "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "DAL"
+                "abbreviation": "DET"
+              },
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401909453",
+          "gameDate": "2026-12-06T03:00Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "MEM"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "POR"
               },
               "score": 0
             }
@@ -61,8 +61,8 @@
   "_meta": {
     "source": "espn",
     "urls": [
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204"
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204",
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
     ],
     "games_count": 2,
     "http_timeout_sec": 12.0,
