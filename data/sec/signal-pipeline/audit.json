@@ -1,31 +1,18 @@
 {
   "schema": "mypybite.signal-pipeline-audit.v1",
-  "runAt": "2026-12-05T01:22:24Z",
-  "watchedCandidateCount": 597,
-  "pendingCandidateCount": 3,
+  "runAt": "2026-12-07T23:28:26Z",
+  "watchedCandidateCount": 612,
+  "pendingCandidateCount": 15,
   "autoApprovedCount": 0,
-  "quarantinedCount": 3,
+  "quarantinedCount": 15,
   "records": [
     {
-      "candidateId": "sec:0001193125-26-488627:0001682852",
+      "candidateId": "sec:0001700537-26-000028:0001690820",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001193125-26-488627",
-      "cik": "0001682852",
-      "completedAt": "2026-12-05T01:22:24Z",
-      "stage": "document-collection",
-      "reasons": [
-        "Document URL leaves the expected accession directory."
-      ],
-      "eventId": null
-    },
-    {
-      "candidateId": "sec:0001493152-26-055468:0001507605",
-      "pipelineVersion": 1,
-      "status": "quarantined",
-      "accessionNumber": "0001493152-26-055468",
-      "cik": "0001507605",
-      "completedAt": "2026-12-05T01:22:24Z",
+      "accessionNumber": "0001700537-26-000028",
+      "cik": "0001690820",
+      "completedAt": "2026-12-07T23:28:26Z",
       "stage": "publication-gate",
       "reasons": [
         "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
@@ -36,15 +23,226 @@
       "eventId": null
     },
     {
-      "candidateId": "sec:0001140361-26-047069:0001404912",
+      "candidateId": "sec:0000909832-26-000169:0000909832",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001140361-26-047069",
-      "cik": "0001404912",
-      "completedAt": "2026-12-05T01:22:24Z",
-      "stage": "document-collection",
+      "accessionNumber": "0000909832-26-000169",
+      "cik": "0000909832",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
       "reasons": [
-        "Document URL leaves the expected accession directory."
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0001579299-26-000031:0000104169",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0001579299-26-000031",
+      "cik": "0000104169",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0002110304-26-000026:0000104169",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0002110304-26-000026",
+      "cik": "0000104169",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0002110643-26-000024:0000104169",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0002110643-26-000024",
+      "cik": "0000104169",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0002058309-26-000022:0000104169",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0002058309-26-000022",
+      "cik": "0000104169",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0001886367-26-000032:0000104169",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0001886367-26-000032",
+      "cik": "0000104169",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000219:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000219",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000218:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000218",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000217:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000217",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000216:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000216",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000215:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000215",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000214:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000214",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000213:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000213",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    {
+      "candidateId": "sec:0000037996-26-000212:0000037996",
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0000037996-26-000212",
+      "cik": "0000037996",
+      "completedAt": "2026-12-07T23:28:26Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence.",
+        "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
+        "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
       ],
       "eventId": null
     }
