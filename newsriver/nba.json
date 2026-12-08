@@ -1,83 +1,31 @@
 {
-  "generated_utc": "2026-12-07T15:35:51.185364Z",
+  "generated_utc": "2026-12-08T04:36:34.471991Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401937103",
-          "gameDate": "2026-12-08T00:00Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "MIA"
-              },
-              "score": 0
-            },
-            "home": {
-              "team": {
-                "abbreviation": "IND"
-              },
-              "score": 0
-            }
-          }
-        },
-        {
-          "gamePk": "401937104",
-          "gameDate": "2026-12-08T00:30Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "CHA"
-              },
-              "score": 0
-            },
-            "home": {
-              "team": {
-                "abbreviation": "TOR"
-              },
-              "score": 0
-            }
-          }
-        },
-        {
           "gamePk": "401937105",
           "gameDate": "2026-12-08T01:00Z",
           "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
+            "detailedState": "Final",
+            "abstractGameState": "Final"
           },
           "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "BKN"
               },
-              "score": 0
+              "score": 118
             },
             "home": {
               "team": {
                 "abbreviation": "CHI"
               },
-              "score": 0
+              "score": 91
             }
           }
         },
@@ -85,25 +33,77 @@
           "gamePk": "401937106",
           "gameDate": "2026-12-08T01:00Z",
           "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
+            "detailedState": "Final",
+            "abstractGameState": "Final"
           },
           "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "GSW"
               },
-              "score": 0
+              "score": 120
             },
             "home": {
               "team": {
                 "abbreviation": "NOP"
               },
-              "score": 0
+              "score": 119
+            }
+          }
+        },
+        {
+          "gamePk": "401937104",
+          "gameDate": "2026-12-08T00:30Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "CHA"
+              },
+              "score": 111
+            },
+            "home": {
+              "team": {
+                "abbreviation": "TOR"
+              },
+              "score": 117
+            }
+          }
+        },
+        {
+          "gamePk": "401937103",
+          "gameDate": "2026-12-08T00:00Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "MIA"
+              },
+              "score": 110
+            },
+            "home": {
+              "team": {
+                "abbreviation": "IND"
+              },
+              "score": 138
             }
           }
         }
