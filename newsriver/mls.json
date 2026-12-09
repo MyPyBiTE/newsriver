@@ -3,8 +3,8 @@
     {
       "games": [
         {
-          "gamePk": "401937455",
-          "gameDate": "2026-12-06T17:00Z",
+          "gamePk": "401938766",
+          "gameDate": "2026-12-12T23:30Z",
           "status": {
             "detailedState": "Preview",
             "abstractGameState": "Preview"
@@ -16,21 +16,21 @@
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "CIN"
+                "abbreviation": "CLT"
               },
-              "score": 1
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "CLT"
+                "abbreviation": "NE"
               },
-              "score": 3
+              "score": 0
             }
           }
         },
         {
-          "gamePk": "401937600",
-          "gameDate": "2026-12-06T20:30Z",
+          "gamePk": "401938810",
+          "gameDate": "2026-12-13T02:00Z",
           "status": {
             "detailedState": "Preview",
             "abstractGameState": "Preview"
@@ -44,39 +44,13 @@
               "team": {
                 "abbreviation": "STL"
               },
-              "score": 2
-            },
-            "home": {
-              "team": {
-                "abbreviation": "DAL"
-              },
               "score": 0
-            }
-          }
-        },
-        {
-          "gamePk": "401937447",
-          "gameDate": "2026-12-06T23:30Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "SJ"
-              },
-              "score": 2
             },
             "home": {
               "team": {
                 "abbreviation": "VAN"
               },
-              "score": 4
+              "score": 0
             }
           }
         }
