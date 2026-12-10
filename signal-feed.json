@@ -1,14 +1,14 @@
 {
   "schema": "mypybite.signal-feed.v1",
-  "generatedAt": "2026-12-10T14:10:20Z",
-  "leadershipGeneratedAt": "2026-12-09T19:15:05Z",
+  "generatedAt": "2026-12-10T21:09:02Z",
+  "leadershipGeneratedAt": "2026-12-10T21:09:02Z",
   "fundamentalsGeneratedAt": "2026-12-09T21:40:06Z",
   "disclaimer": "Research preview. Leadership candidates are not confirmed appointments and are not scored. Filing explanations are educational context, not investment advice.",
   "stats": {
     "issuerCount": 75,
     "seatCount": 150,
-    "candidateSeatCount": 25,
-    "unresolvedSeatCount": 125,
+    "candidateSeatCount": 26,
+    "unresolvedSeatCount": 124,
     "maximumManagementScore": 125,
     "availableFilingCount": 14083,
     "publishedFilingCount": 500
@@ -16998,7 +16998,18 @@
         "capital-return"
       ],
       "leadershipStatus": "unlinked",
-      "leadershipCandidates": [],
+      "leadershipCandidates": [
+        {
+          "seat": "chief-executive",
+          "name": "SCHARF CHARLES W",
+          "reportedTitle": "CHAIRMAN AND CEO",
+          "lastObservedDate": "2026-12-07",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000119535826000002/form4-12092026_101221.xml",
+          "status": "candidate-from-form4",
+          "evaluationEligible": false,
+          "confidence": "D"
+        }
+      ],
       "fundamentalStanding": {
         "ticker": "WFC",
         "cik": "0000072971",
@@ -36070,11 +36081,11 @@
       }
     }
   ],
-  "researchGeneratedAt": "2026-12-09T19:15:05Z",
+  "researchGeneratedAt": "2026-12-10T21:09:02Z",
   "freshness": {
     "status": "current",
-    "feedGeneratedAt": "2026-12-10T14:10:20Z",
-    "sourceObservedAt": "2026-12-10T14:10:20Z",
+    "feedGeneratedAt": "2026-12-10T21:09:02Z",
+    "sourceObservedAt": "2026-12-10T21:09:02Z",
     "latestFiledDate": "2026-12-10",
     "latestAcceptedAt": "2026-12-10T09:08:06-05:00",
     "recommendedRefreshSeconds": 300,

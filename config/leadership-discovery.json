@@ -1,13 +1,13 @@
 {
   "schema": "mypybite.leadership-discovery.v1",
-  "generatedAt": "2026-12-09T19:15:05Z",
+  "generatedAt": "2026-12-10T21:09:02Z",
   "rosterAsOf": "2026-10-15",
   "method": "Daily principal-officer observations from official Form 4 titles. Observations are not appointment or tenure confirmation.",
   "form4SearchDepth": 30,
   "seatCount": 150,
-  "candidateSeatCount": 25,
-  "unresolvedSeatCount": 125,
-  "uniqueCandidatePeople": 25,
+  "candidateSeatCount": 26,
+  "unresolvedSeatCount": 124,
+  "uniqueCandidatePeople": 26,
   "seats": [
     {
       "issuerCik": "0000320193",
@@ -519,8 +519,23 @@
       "ticker": "WFC",
       "legalName": "WELLS FARGO & COMPANY/MN",
       "seat": "chief-executive",
-      "status": "unresolved",
-      "candidates": []
+      "status": "candidate-found",
+      "candidates": [
+        {
+          "personCik": "0001195358",
+          "canonicalName": "SCHARF CHARLES W",
+          "reportedTitle": "CHAIRMAN AND CEO",
+          "lastObservedDate": "2026-12-07",
+          "accessionNumber": "0001195358-26-000002",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000119535826000002/form4-12092026_101221.xml",
+          "identityStatus": "candidate-from-form4",
+          "appointmentDate": null,
+          "appointmentDateStatus": "unresolved",
+          "evaluationEligible": false,
+          "confidence": "D",
+          "role": "chief-executive"
+        }
+      ]
     },
     {
       "issuerCik": "0000072971",
