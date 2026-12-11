@@ -1,22 +1,20 @@
 {
   "schema": "mypybite.signal-pipeline-audit.v1",
-  "runAt": "2026-12-11T02:58:37Z",
-  "watchedCandidateCount": 648,
+  "runAt": "2026-12-11T14:46:45Z",
+  "watchedCandidateCount": 649,
   "pendingCandidateCount": 1,
   "autoApprovedCount": 0,
   "quarantinedCount": 1,
   "records": [
     {
-      "candidateId": "sec:0001140361-26-047716:0000320193",
+      "candidateId": "sec:0001205247-26-000012:0000040545",
       "pipelineVersion": 1,
       "status": "quarantined",
-      "accessionNumber": "0001140361-26-047716",
-      "cik": "0000320193",
-      "completedAt": "2026-12-11T02:58:37Z",
+      "accessionNumber": "0001205247-26-000012",
+      "cik": "0000040545",
+      "completedAt": "2026-12-11T14:46:45Z",
       "stage": "publication-gate",
       "reasons": [
-        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
-        "Important and Critical events require high confidence; other events require at least moderate confidence.",
         "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
         "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
       ],
