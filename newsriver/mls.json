@@ -3,8 +3,8 @@
     {
       "games": [
         {
-          "gamePk": "401938766",
-          "gameDate": "2026-12-12T23:30Z",
+          "gamePk": "401938809",
+          "gameDate": "2026-12-19T02:00Z",
           "status": {
             "detailedState": "Preview",
             "abstractGameState": "Preview"
@@ -15,34 +15,8 @@
           },
           "teams": {
             "away": {
-              "team": {
-                "abbreviation": "CLT"
-              },
-              "score": 0
-            },
-            "home": {
               "team": {
                 "abbreviation": "NE"
-              },
-              "score": 2
-            }
-          }
-        },
-        {
-          "gamePk": "401938810",
-          "gameDate": "2026-12-13T02:00Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "STL"
               },
               "score": 0
             },
@@ -50,7 +24,7 @@
               "team": {
                 "abbreviation": "VAN"
               },
-              "score": 2
+              "score": 0
             }
           }
         }
