@@ -1,7 +1,7 @@
 {
   "schema": "mypybite.signal-pipeline-state.v1",
   "pipelineVersion": 1,
-  "updatedAt": "2026-12-15T19:19:52Z",
+  "updatedAt": "2026-12-16T04:37:27Z",
   "candidates": {
     "sec:0000004962-26-000409:0000004962": {
       "pipelineVersion": 1,
@@ -8920,6 +8920,18 @@
         "Important and Critical events require high confidence; other events require at least moderate confidence.",
         "Automatic publication currently supports Form 8-K and 8-K/A only; other forms require a form-specific reader.",
         "The selected passage must state a concrete corporate action and must not be filing instructions or regulatory boilerplate."
+      ],
+      "eventId": null
+    },
+    "sec:0001104659-26-137459:0001318605": {
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0001104659-26-137459",
+      "cik": "0001318605",
+      "completedAt": "2026-12-16T04:37:27Z",
+      "stage": "document-collection",
+      "reasons": [
+        "Document URL leaves the expected accession directory."
       ],
       "eventId": null
     }
