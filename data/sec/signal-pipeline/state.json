@@ -1,7 +1,7 @@
 {
   "schema": "mypybite.signal-pipeline-state.v1",
   "pipelineVersion": 1,
-  "updatedAt": "2026-12-17T05:33:28Z",
+  "updatedAt": "2026-12-17T16:10:32Z",
   "candidates": {
     "sec:0000004962-26-000409:0000004962": {
       "pipelineVersion": 1,
@@ -9174,6 +9174,19 @@
       "stage": "document-collection",
       "reasons": [
         "Document URL leaves the expected accession directory."
+      ],
+      "eventId": null
+    },
+    "sec:0001753926-26-002444:0001819994": {
+      "pipelineVersion": 1,
+      "status": "quarantined",
+      "accessionNumber": "0001753926-26-002444",
+      "cik": "0001819994",
+      "completedAt": "2026-12-17T16:10:32Z",
+      "stage": "publication-gate",
+      "reasons": [
+        "Who, What, When and How must be source-supported; undisclosed Why or Where must be explicit.",
+        "Important and Critical events require high confidence; other events require at least moderate confidence."
       ],
       "eventId": null
     }
