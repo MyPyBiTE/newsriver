@@ -1,57 +1,31 @@
 {
-  "generated_utc": "2026-12-20T00:06:44.962942Z",
+  "generated_utc": "2026-12-20T04:50:40.579338Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401910145",
-          "gameDate": "2026-12-19T23:00Z",
+          "gamePk": "401910148",
+          "gameDate": "2026-12-20T02:00Z",
           "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
+            "detailedState": "Final",
+            "abstractGameState": "Final"
           },
           "linescore": {
-            "currentPeriodOrdinal": "2nd",
-            "currentQuarter": "2nd"
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "POR"
+                "abbreviation": "LAL"
               },
-              "score": 49
+              "score": 114
             },
             "home": {
               "team": {
-                "abbreviation": "CHA"
+                "abbreviation": "DEN"
               },
-              "score": 56
-            }
-          }
-        },
-        {
-          "gamePk": "401910146",
-          "gameDate": "2026-12-20T00:00Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "ORL"
-              },
-              "score": 0
-            },
-            "home": {
-              "team": {
-                "abbreviation": "ATL"
-              },
-              "score": 0
+              "score": 106
             }
           }
         },
@@ -59,51 +33,77 @@
           "gamePk": "401910147",
           "gameDate": "2026-12-20T01:00Z",
           "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
+            "detailedState": "Final",
+            "abstractGameState": "Final"
           },
           "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "CHI"
               },
-              "score": 0
+              "score": 107
             },
             "home": {
               "team": {
                 "abbreviation": "DAL"
               },
-              "score": 0
+              "score": 128
             }
           }
         },
         {
-          "gamePk": "401910148",
-          "gameDate": "2026-12-20T02:00Z",
+          "gamePk": "401910146",
+          "gameDate": "2026-12-20T00:00Z",
           "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
+            "detailedState": "Final",
+            "abstractGameState": "Final"
           },
           "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "LAL"
+                "abbreviation": "ORL"
               },
-              "score": 0
+              "score": 91
             },
             "home": {
               "team": {
-                "abbreviation": "DEN"
+                "abbreviation": "ATL"
               },
-              "score": 0
+              "score": 99
+            }
+          }
+        },
+        {
+          "gamePk": "401910145",
+          "gameDate": "2026-12-19T23:00Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "POR"
+              },
+              "score": 119
+            },
+            "home": {
+              "team": {
+                "abbreviation": "CHA"
+              },
+              "score": 108
             }
           }
         }
