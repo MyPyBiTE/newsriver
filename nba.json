@@ -1,47 +1,8 @@
 {
-  "generated_utc": "2026-12-24T09:28:38.900170Z",
+  "generated_utc": "2026-12-24T16:45:15.538705Z",
   "dates": [
     {
-      "games": [
-        {
-          "gamePk": "401910186",
-          "gameDate": "2026-12-24T03:30Z",
-          "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "GSW"
-              },
-              "score": 109
-            },
-            "home": {
-              "team": {
-                "abbreviation": "LAC"
-              },
-              "score": 114
-            }
-          }
-        }
-      ]
+      "games": []
     }
-  ],
-  "_meta": {
-    "source": "espn",
-    "urls": [
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223",
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261224"
-    ],
-    "games_count": 1,
-    "http_timeout_sec": 12.0,
-    "version": "nba-relay-1.1",
-    "preview_hours": 36,
-    "final_hours": 6
-  }
+  ]
 }
