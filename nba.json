@@ -1,57 +1,31 @@
 {
-  "generated_utc": "2026-12-25T15:47:29.427705Z",
+  "generated_utc": "2026-12-25T20:56:10.467594Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401909097",
-          "gameDate": "2026-12-25T17:00Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "SAS"
-              },
-              "score": 0
-            },
-            "home": {
-              "team": {
-                "abbreviation": "NYK"
-              },
-              "score": 0
-            }
-          }
-        },
-        {
           "gamePk": "401909098",
           "gameDate": "2026-12-25T19:30Z",
           "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
+            "detailedState": "Live",
+            "abstractGameState": "Live"
           },
           "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "2nd",
+            "currentQuarter": "2nd"
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "MIA"
               },
-              "score": 0
+              "score": 41
             },
             "home": {
               "team": {
                 "abbreviation": "BOS"
               },
-              "score": 0
+              "score": 60
             }
           }
         },
@@ -130,6 +104,32 @@
                 "abbreviation": "GSW"
               },
               "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401909097",
+          "gameDate": "2026-12-25T17:00Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "SAS"
+              },
+              "score": 93
+            },
+            "home": {
+              "team": {
+                "abbreviation": "NYK"
+              },
+              "score": 91
             }
           }
         }
