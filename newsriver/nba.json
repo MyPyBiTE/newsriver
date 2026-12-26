@@ -1,57 +1,31 @@
 {
-  "generated_utc": "2026-12-26T18:44:50.290957Z",
+  "generated_utc": "2026-12-26T22:28:42.248359Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401910187",
-          "gameDate": "2026-12-26T18:00Z",
+          "gamePk": "401910188",
+          "gameDate": "2026-12-26T20:30Z",
           "status": {
             "detailedState": "Live",
             "abstractGameState": "Live"
           },
           "linescore": {
-            "currentPeriodOrdinal": "2nd",
-            "currentQuarter": "2nd"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "POR"
-              },
-              "score": 25
-            },
-            "home": {
-              "team": {
-                "abbreviation": "WSH"
-              },
-              "score": 40
-            }
-          }
-        },
-        {
-          "gamePk": "401910188",
-          "gameDate": "2026-12-26T20:30Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "4th",
+            "currentQuarter": "4th"
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "CHA"
               },
-              "score": 0
+              "score": 97
             },
             "home": {
               "team": {
                 "abbreviation": "ATL"
               },
-              "score": 0
+              "score": 98
             }
           }
         },
@@ -59,25 +33,25 @@
           "gamePk": "401910189",
           "gameDate": "2026-12-26T22:00Z",
           "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
+            "detailedState": "Live",
+            "abstractGameState": "Live"
           },
           "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
+            "currentPeriodOrdinal": "1st",
+            "currentQuarter": "1st"
           },
           "teams": {
             "away": {
               "team": {
                 "abbreviation": "IND"
               },
-              "score": 0
+              "score": 20
             },
             "home": {
               "team": {
                 "abbreviation": "UTAH"
               },
-              "score": 0
+              "score": 8
             }
           }
         },
@@ -208,6 +182,32 @@
                 "abbreviation": "LAC"
               },
               "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910187",
+          "gameDate": "2026-12-26T18:00Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "POR"
+              },
+              "score": 113
+            },
+            "home": {
+              "team": {
+                "abbreviation": "WSH"
+              },
+              "score": 123
             }
           }
         }
