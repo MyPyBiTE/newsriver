@@ -1,60 +1,8 @@
 {
-  "generated_utc": "2026-12-25T20:56:10.467594Z",
+  "generated_utc": "2026-12-26T00:55:27.740760Z",
   "dates": [
     {
       "games": [
-        {
-          "gamePk": "401909098",
-          "gameDate": "2026-12-25T19:30Z",
-          "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": "2nd",
-            "currentQuarter": "2nd"
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "MIA"
-              },
-              "score": 41
-            },
-            "home": {
-              "team": {
-                "abbreviation": "BOS"
-              },
-              "score": 60
-            }
-          }
-        },
-        {
-          "gamePk": "401909099",
-          "gameDate": "2026-12-25T22:00Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "PHI"
-              },
-              "score": 0
-            },
-            "home": {
-              "team": {
-                "abbreviation": "LAL"
-              },
-              "score": 0
-            }
-          }
-        },
         {
           "gamePk": "401909100",
           "gameDate": "2026-12-26T01:00Z",
@@ -108,8 +56,8 @@
           }
         },
         {
-          "gamePk": "401909097",
-          "gameDate": "2026-12-25T17:00Z",
+          "gamePk": "401909099",
+          "gameDate": "2026-12-25T22:00Z",
           "status": {
             "detailedState": "Final",
             "abstractGameState": "Final"
@@ -121,15 +69,41 @@
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "SAS"
+                "abbreviation": "PHI"
               },
-              "score": 93
+              "score": 126
             },
             "home": {
               "team": {
-                "abbreviation": "NYK"
+                "abbreviation": "LAL"
               },
-              "score": 91
+              "score": 104
+            }
+          }
+        },
+        {
+          "gamePk": "401909098",
+          "gameDate": "2026-12-25T19:30Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "MIA"
+              },
+              "score": 85
+            },
+            "home": {
+              "team": {
+                "abbreviation": "BOS"
+              },
+              "score": 131
             }
           }
         }
@@ -142,7 +116,7 @@
       "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261224",
       "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225"
     ],
-    "games_count": 5,
+    "games_count": 4,
     "http_timeout_sec": 12.0,
     "version": "nba-relay-1.1",
     "preview_hours": 36,
