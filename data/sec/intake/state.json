@@ -1,11 +1,37 @@
 {
   "schema": "mypybite.sec-intake.v1",
-  "updatedAt": "2026-12-26T15:49:29Z",
-  "recordCount": 92447,
-  "latestFiledDate": "2026-12-23",
+  "updatedAt": "2026-12-29T17:29:10Z",
+  "recordCount": 93699,
+  "latestFiledDate": "2026-12-28",
   "requestedEndDate": null,
-  "resolvedArchiveEndDate": "2026-12-23",
+  "resolvedArchiveEndDate": "2026-12-28",
   "checkedSources": [
+    {
+      "date": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261228.idx",
+      "status": "ok",
+      "targetRecords": 1252
+    },
+    {
+      "date": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261227.idx",
+      "status": "not_found"
+    },
+    {
+      "date": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261226.idx",
+      "status": "not_found"
+    },
+    {
+      "date": "2026-12-25",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261225.idx",
+      "status": "not_found"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261224.idx",
+      "status": "not_found"
+    },
     {
       "date": "2026-12-23",
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261223.idx",
@@ -57,34 +83,6 @@
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261215.idx",
       "status": "ok",
       "targetRecords": 1861
-    },
-    {
-      "date": "2026-12-14",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261214.idx",
-      "status": "ok",
-      "targetRecords": 1854
-    },
-    {
-      "date": "2026-12-13",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261213.idx",
-      "status": "not_found"
-    },
-    {
-      "date": "2026-12-12",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261212.idx",
-      "status": "not_found"
-    },
-    {
-      "date": "2026-12-11",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261211.idx",
-      "status": "ok",
-      "targetRecords": 1880
-    },
-    {
-      "date": "2026-12-10",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261210.idx",
-      "status": "ok",
-      "targetRecords": 1519
     }
   ]
 }
