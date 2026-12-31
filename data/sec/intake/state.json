@@ -1,11 +1,23 @@
 {
   "schema": "mypybite.sec-intake.v1",
-  "updatedAt": "2026-12-30T17:14:22Z",
-  "recordCount": 93699,
-  "latestFiledDate": "2026-12-28",
+  "updatedAt": "2026-12-31T17:27:21Z",
+  "recordCount": 95524,
+  "latestFiledDate": "2026-12-30",
   "requestedEndDate": null,
-  "resolvedArchiveEndDate": "2026-12-28",
+  "resolvedArchiveEndDate": "2026-12-30",
   "checkedSources": [
+    {
+      "date": "2026-12-30",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261230.idx",
+      "status": "ok",
+      "targetRecords": 883
+    },
+    {
+      "date": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261229.idx",
+      "status": "ok",
+      "targetRecords": 943
+    },
     {
       "date": "2026-12-28",
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261228.idx",
@@ -71,18 +83,6 @@
       "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261217.idx",
       "status": "ok",
       "targetRecords": 2697
-    },
-    {
-      "date": "2026-12-16",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261216.idx",
-      "status": "ok",
-      "targetRecords": 2021
-    },
-    {
-      "date": "2026-12-15",
-      "source": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261215.idx",
-      "status": "ok",
-      "targetRecords": 1861
     }
   ]
 }
