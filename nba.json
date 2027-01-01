@@ -1,109 +1,161 @@
 {
-  "generated_utc": "2027-01-01T03:11:56.933627Z",
+  "generated_utc": "2027-01-01T11:18:58.342497Z",
   "dates": [
     {
       "games": [
         {
-          "gamePk": "401910232",
-          "gameDate": "2027-01-01T01:00Z",
+          "gamePk": "401910235",
+          "gameDate": "2027-01-01T22:00Z",
           "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "4th",
-            "currentQuarter": "4th"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "LAL"
+                "abbreviation": "SAS"
               },
-              "score": 99
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "NOP"
+                "abbreviation": "WSH"
               },
-              "score": 87
+              "score": 0
             }
           }
         },
         {
-          "gamePk": "401910233",
-          "gameDate": "2027-01-01T01:00Z",
+          "gamePk": "401910236",
+          "gameDate": "2027-01-02T00:30Z",
           "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "4th",
-            "currentQuarter": "4th"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "MIA"
+                "abbreviation": "ORL"
               },
-              "score": 96
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "OKC"
+                "abbreviation": "DET"
               },
-              "score": 96
+              "score": 0
             }
           }
         },
         {
-          "gamePk": "401910234",
-          "gameDate": "2027-01-01T02:00Z",
+          "gamePk": "401910237",
+          "gameDate": "2027-01-02T00:30Z",
           "status": {
-            "detailedState": "Live",
-            "abstractGameState": "Live"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "2nd",
-            "currentQuarter": "2nd"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "NYK"
+                "abbreviation": "LAC"
               },
-              "score": 47
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "PHX"
+                "abbreviation": "TOR"
               },
-              "score": 62
+              "score": 0
             }
           }
         },
         {
-          "gamePk": "401910231",
-          "gameDate": "2026-12-31T23:00Z",
+          "gamePk": "401910238",
+          "gameDate": "2027-01-02T01:00Z",
           "status": {
-            "detailedState": "Final",
-            "abstractGameState": "Final"
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
           },
           "linescore": {
-            "currentPeriodOrdinal": "Final",
-            "currentQuarter": "Final"
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
           },
           "teams": {
             "away": {
               "team": {
-                "abbreviation": "BKN"
+                "abbreviation": "PHI"
               },
-              "score": 129
+              "score": 0
             },
             "home": {
               "team": {
-                "abbreviation": "SAC"
+                "abbreviation": "MIL"
               },
-              "score": 105
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910239",
+          "gameDate": "2027-01-02T01:30Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "DAL"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "HOU"
+              },
+              "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910240",
+          "gameDate": "2027-01-02T02:30Z",
+          "status": {
+            "detailedState": "Preview",
+            "abstractGameState": "Preview"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": null,
+            "currentQuarter": null
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "BOS"
+              },
+              "score": 0
+            },
+            "home": {
+              "team": {
+                "abbreviation": "UTAH"
+              },
+              "score": 0
             }
           }
         }
@@ -113,10 +165,10 @@
   "_meta": {
     "source": "espn",
     "urls": [
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230",
-      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231"
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101"
     ],
-    "games_count": 4,
+    "games_count": 6,
     "http_timeout_sec": 12.0,
     "version": "nba-relay-1.1",
     "preview_hours": 36,
