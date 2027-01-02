@@ -1,34 +1,8 @@
 {
-  "generated_utc": "2027-01-01T18:55:35.390791Z",
+  "generated_utc": "2027-01-02T00:27:15.739270Z",
   "dates": [
     {
       "games": [
-        {
-          "gamePk": "401910235",
-          "gameDate": "2027-01-01T22:00Z",
-          "status": {
-            "detailedState": "Preview",
-            "abstractGameState": "Preview"
-          },
-          "linescore": {
-            "currentPeriodOrdinal": null,
-            "currentQuarter": null
-          },
-          "teams": {
-            "away": {
-              "team": {
-                "abbreviation": "SAS"
-              },
-              "score": 0
-            },
-            "home": {
-              "team": {
-                "abbreviation": "WSH"
-              },
-              "score": 0
-            }
-          }
-        },
         {
           "gamePk": "401910236",
           "gameDate": "2027-01-02T00:30Z",
@@ -156,6 +130,32 @@
                 "abbreviation": "UTAH"
               },
               "score": 0
+            }
+          }
+        },
+        {
+          "gamePk": "401910235",
+          "gameDate": "2027-01-01T22:00Z",
+          "status": {
+            "detailedState": "Final",
+            "abstractGameState": "Final"
+          },
+          "linescore": {
+            "currentPeriodOrdinal": "Final",
+            "currentQuarter": "Final"
+          },
+          "teams": {
+            "away": {
+              "team": {
+                "abbreviation": "SAS"
+              },
+              "score": 120
+            },
+            "home": {
+              "team": {
+                "abbreviation": "WSH"
+              },
+              "score": 101
             }
           }
         }
